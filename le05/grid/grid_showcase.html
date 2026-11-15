@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Grid: grid and subgrid</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 50rem;
+            margin-inline: auto;
+            padding: 1.25rem;
+            line-height: 1.5;
+        }
+
+        h2 {
+            padding-inline-start: 0.625rem;
+            border-inline-start: 0.4rem solid rgb(255 204 0);
+        }
+
+        /* Styles for the containers (background and border) */
+        .container {
+            margin-block-end: 0.625rem;
+            padding: 0.625rem;
+            border: 0.2rem solid rgb(51 51 51);
+            background-color: rgb(240 240 240);
+        }
+
+        /* 1. Block grid */
+        .block-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Two columns of equal width */
+            gap: 0.625rem;
+        }
+
+        .item {
+            padding: 0.625rem;
+            font-weight: bold;
+            text-align: center;
+            background-color: rgb(255 204 0);
+        }
+
+        /* 2. Subgrid */
+        .main-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr); /* Five columns in the outer grid */
+            gap: 0.625rem;
+        }
+
+        /* The container that uses the subgrid */
+        .subgrid-container {
+            grid-column: span 3; /* Spans three columns of the outer grid */
+            display: grid; /* Becomes a grid itself ... */
+            grid-template-columns: subgrid; /* ... and adopts the columns of the outer grid */
+            border: 0.2rem dashed rgb(102 102 102);
+            background-color: rgb(224 224 224);
+        }
+
+        .sub-item {
+            padding: 0.625rem;
+            color: white;
+            font-weight: bold;
+            text-align: center;
+            background-color: rgb(255 85 85);
+        }
+    </style>
+</head>
+<body>
+<h1>CSS Grid Showcase</h1>
+
+<h2>1. display: grid</h2>
+<p>By default, the following container takes up the full available width:</p>
+
+<div class="container block-grid">
+    <div class="item">A</div>
+    <div class="item">B</div>
+</div>
+
+<p>This interrupts the flow of the text before and after the grid.</p>
+
+<h2>2. Subgrid</h2>
+<p>
+    The outer grid has 5 columns. The middle element (gray, dashed) spans 3 columns. Its children (the red boxes)
+    use <code>subgrid</code> to align exactly with the columns of the outer grid.
+</p>
+
+<div class="container main-grid">
+    <div class="item">1</div>
+    <div class="subgrid-container">
+        <div class="sub-item">Sub A</div>
+        <div class="sub-item">Sub B</div>
+        <div class="sub-item">Sub C</div>
+    </div>
+    <div class="item">5</div>
+</div>
+</body>
+</html>

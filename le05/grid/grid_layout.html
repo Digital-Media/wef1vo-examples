@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid: page layout</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, sans-serif;
+            color: rgb(236 233 230);
+            line-height: 1.5;
+        }
+
+        /* Mobile first: one column, the areas below each other */
+        #container {
+            display: grid;
+            grid-template-areas:
+                "header"
+                "nav"
+                "main"
+                "aside"
+                "footer";
+            gap: 0.5rem;
+            width: calc(100% - 2rem);
+            max-width: 60rem;
+            margin-inline: auto;
+        }
+
+        header {
+            grid-area: header;
+        }
+
+        nav {
+            grid-area: nav;
+        }
+
+        main {
+            grid-area: main;
+        }
+
+        aside {
+            grid-area: aside;
+        }
+
+        footer {
+            grid-area: footer;
+        }
+
+        header {
+            background-color: rgb(250 94 94);
+        }
+
+        nav {
+            background-color: rgb(255 132 0);
+        }
+
+        main {
+            color: rgb(67 67 67);
+            background-color: rgb(255 182 0);
+        }
+
+        aside {
+            background-color: rgb(228 42 135);
+        }
+
+        footer {
+            background-color: rgb(67 67 67);
+        }
+
+        header, nav, main, aside, footer {
+            padding: 0.5em;
+        }
+
+        /* From 48rem on: three columns */
+        @media (width >= 48rem) {
+            #container {
+                grid-template-columns: 15rem 1fr 12rem;
+                grid-template-areas:
+                    "header header header"
+                    "nav    main   aside"
+                    "footer footer footer";
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="container">
+    <header>
+        <h1>Heading</h1>
+    </header>
+    <nav>
+        <ul>
+            <li>Navigation 1</li>
+            <li>Navigation 2</li>
+        </ul>
+    </nav>
+    <main>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+            sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis,
+            ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo,
+            fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae,
+            justo.</p>
+    </main>
+    <aside>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+    </aside>
+    <footer>
+        <p>&copy; 2026 The Author</p>
+    </footer>
+</div>
+</body>
+</html>

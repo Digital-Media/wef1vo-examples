@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Custom properties</title>
+    <style>
+        body {
+            --bg-color: rgb(255 182 0);
+            --text-color: rgb(236 233 230);
+            --margin: 0.625rem;
+            --size: 12.5rem;
+            display: flex;
+            font-family: system-ui, sans-serif;
+            color: var(--text-color);
+        }
+
+        div, p {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: var(--size);
+            height: var(--size);
+            margin: var(--margin);
+            background-color: var(--bg-color, red);
+        }
+
+        div {
+            --bg-color: rgb(250 94 94);
+        }
+
+        p {
+            --text-color: rgb(67 67 67);
+            color: var(--text-color);
+        }
+    </style>
+</head>
+<body>
+<div>Element 1</div>
+<div>Element 2</div>
+<p>Element 3</p>
+</body>
+</html>

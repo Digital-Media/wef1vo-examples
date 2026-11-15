@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap: column types</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+        }
+
+        .row {
+            margin-block: 1rem;
+        }
+
+        .row > div:first-child {
+            background-color: rgb(255 182 0);
+        }
+
+        .row > div:last-child {
+            background-color: rgb(255 132 0);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="row">
+        <div class="col-6">Column 1 XS (&lt; 576px)</div>
+        <div class="col-6">Column 2 XS (&lt; 576px)</div>
+    </div>
+
+    <div class="row">
+        <div class="sm:col-6">Column 1 SM (&ge; 576px)</div>
+        <div class="sm:col-6">Column 2 SM (&ge; 576px)</div>
+    </div>
+
+    <div class="row">
+        <div class="md:col-6">Column 1 MD (&ge; 768px)</div>
+        <div class="md:col-6">Column 2 MD (&ge; 768px)</div>
+    </div>
+
+    <div class="row">
+        <div class="lg:col-6">Column 1 LG (&ge; 1024px)</div>
+        <div class="lg:col-6">Column 2 LG (&ge; 1024px)</div>
+    </div>
+
+    <div class="row">
+        <div class="xl:col-6">Column 1 XL (&ge; 1280px)</div>
+        <div class="xl:col-6">Column 2 XL (&ge; 1280px)</div>
+    </div>
+
+    <div class="row">
+        <div class="2xl:col-6">Column 1 2XL (&ge; 1536px)</div>
+        <div class="2xl:col-6">Column 2 2XL (&ge; 1536px)</div>
+    </div>
+</div>
+</body>
+</html>

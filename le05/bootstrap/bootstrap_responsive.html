@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap: responsive columns</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+        }
+
+        .row {
+            margin-block: 1rem;
+        }
+
+        .row > div {
+            background-color: rgb(250 94 94);
+        }
+
+        .row > div:first-child {
+            background-color: rgb(255 182 0);
+        }
+
+        .row > div:last-child {
+            background-color: rgb(255 132 0);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="row">
+        <div class="md:col-4 lg:col-3">Column 1</div>
+        <div class="md:col-8 lg:col-6">Column 2</div>
+        <div class="md:col-12 lg:col-3">Column 3</div>
+    </div>
+</div>
+</body>
+</html>

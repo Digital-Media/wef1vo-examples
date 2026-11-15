@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Flexbox: growing and shrinking</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, sans-serif;
+            color: rgb(236 233 230);
+            line-height: 1.5;
+            padding: 1rem;
+        }
+
+        h2 {
+            margin-block: 1rem 0.25rem;
+            color: rgb(67 67 67);
+            font-size: 1rem;
+        }
+
+        .columns {
+            display: flex;
+        }
+
+        /* Fixed container widths, so that the calculation can be followed */
+        .width-960 {
+            width: 960px;
+        }
+
+        .width-1200 {
+            width: 1200px;
+        }
+
+        .width-720 {
+            width: 720px;
+        }
+
+        nav {
+            flex: 1 1 240px;
+        }
+
+        main {
+            flex: 2 2 600px;
+        }
+
+        aside {
+            flex: 1 1 120px;
+        }
+
+        nav {
+            background-color: rgb(255 132 0);
+        }
+
+        main {
+            color: rgb(67 67 67);
+            background-color: rgb(255 182 0);
+        }
+
+        aside {
+            background-color: rgb(228 42 135);
+        }
+
+        /* No padding on the flex items: flex-shrink uses the size without padding */
+        .columns p {
+            padding: 0.5em;
+        }
+
+        .columns ul {
+            padding: 0.5em 0.5em 0.5em 1.5em;
+        }
+    </style>
+</head>
+<body>
+<h2>Container: 960px</h2>
+<div class="columns width-960">
+    <nav>
+        <ul>
+            <li>Navigation 1</li>
+            <li>Navigation 2</li>
+        </ul>
+    </nav>
+    <main>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+            sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+    </main>
+    <aside>
+        <p>Links and news</p>
+    </aside>
+</div>
+<h2>Container: 1200px</h2>
+<div class="columns width-1200">
+    <nav>
+        <ul>
+            <li>Navigation 1</li>
+            <li>Navigation 2</li>
+        </ul>
+    </nav>
+    <main>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+            sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+    </main>
+    <aside>
+        <p>Links and news</p>
+    </aside>
+</div>
+<h2>Container: 720px</h2>
+<div class="columns width-720">
+    <nav>
+        <ul>
+            <li>Navigation 1</li>
+            <li>Navigation 2</li>
+        </ul>
+    </nav>
+    <main>
+        <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+            sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+    </main>
+    <aside>
+        <p>Links and news</p>
+    </aside>
+</div>
+</body>
+</html>

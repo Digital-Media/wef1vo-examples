@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap: many columns</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+        }
+
+        .row {
+            margin-block: 1rem;
+        }
+
+        .row > div:nth-child(2n) {
+            background-color: rgb(255 182 0);
+        }
+
+        .row > div:nth-child(2n+1) {
+            background-color: rgb(255 132 0);
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="row">
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 1</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 2</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 3</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 4</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 5</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 6</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 7</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 8</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 9</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 10</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 11</div>
+        <div class="md:col-6 xl:col-4 2xl:col-3">Column 12</div>
+    </div>
+</div>
+</body>
+</html>

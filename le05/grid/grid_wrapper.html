@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid: wrapper with named grid lines</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, sans-serif;
+            line-height: 1.5;
+        }
+
+        .wrapper {
+            display: grid;
+            grid-template-columns:
+                [full-start] minmax(1rem, 1fr)
+                [content-start] minmax(0, 60rem)
+                [content-end] minmax(1rem, 1fr)
+                [full-end];
+            row-gap: 1rem;
+        }
+
+        /* All children in the middle column ... */
+        .wrapper > * {
+            grid-column: content;
+        }
+
+        /* ... except for elements that should span the whole width */
+        .wrapper > .full-width {
+            grid-column: full;
+        }
+
+        blockquote {
+            padding: 2rem;
+            color: white;
+            font-size: 1.5rem;
+            text-align: center;
+            background-color: rgb(250 94 94);
+        }
+    </style>
+</head>
+<body>
+<div class="wrapper">
+    <h1>A Wrapper with Named Grid Lines</h1>
+    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+        sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies
+        nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel,
+        aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo.</p>
+    <blockquote class="full-width">
+        <p>This quotation spans the whole width of the window.</p>
+    </blockquote>
+    <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
+        sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis, ultricies
+        nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo, fringilla vel,
+        aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo.</p>
+</div>
+</body>
+</html>

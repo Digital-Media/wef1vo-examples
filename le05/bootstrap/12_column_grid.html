@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap: 12-column grid</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+        }
+
+        h1 {
+            margin-block: 2rem;
+            text-align: center;
+        }
+
+        /* Overlay that shows the 12 columns: every column is exactly 1/12 of the row,
+           the gutter is the padding on the left and right of each column */
+        .example .row {
+            --half-gutter: calc(var(--bs-gutter-x) / 2);
+            padding-block: 0.5rem;
+            background-image: repeating-linear-gradient(to right,
+                transparent 0 var(--half-gutter),
+                rgb(0 120 215 / 0.18) var(--half-gutter) calc(100% / 12 - var(--half-gutter)),
+                transparent calc(100% / 12 - var(--half-gutter)) calc(100% / 12));
+        }
+
+        /* The boxes are inside the columns, so the gutters stay visible */
+        .box {
+            padding-block: 0.75rem;
+            text-align: center;
+            color: rgb(255 255 255);
+            background-color: rgb(0 90 160);
+        }
+    </style>
+</head>
+<body>
+<h1>12-Column Grid with Bootstrap</h1>
+<div class="container example">
+    <div class="row">
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+        <div class="col"><div class="box">1</div></div>
+    </div>
+    <div class="row">
+        <div class="col-12"><div class="box">12</div></div>
+    </div>
+    <div class="row">
+        <div class="col-6"><div class="box">6</div></div>
+        <div class="col-6"><div class="box">6</div></div>
+    </div>
+    <div class="row">
+        <div class="col-4"><div class="box">4</div></div>
+        <div class="col-4"><div class="box">4</div></div>
+        <div class="col-4"><div class="box">4</div></div>
+    </div>
+    <div class="row">
+        <div class="col-3"><div class="box">3</div></div>
+        <div class="col-9"><div class="box">9</div></div>
+    </div>
+    <div class="row">
+        <div class="col-3"><div class="box">3</div></div>
+        <div class="col-6"><div class="box">6</div></div>
+        <div class="col-3"><div class="box">3</div></div>
+    </div>
+    <div class="row">
+        <div class="col-8"><div class="box">8</div></div>
+        <div class="col-4"><div class="box">4</div></div>
+    </div>
+    <div class="row">
+        <div class="col-4 offset-4"><div class="box">4 (offset 4)</div></div>
+    </div>
+</div>
+</body>
+</html>

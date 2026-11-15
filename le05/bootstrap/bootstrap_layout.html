@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap: page layout</title>
+    <link rel="stylesheet" href="css/bootstrap-grid.css">
+    <style>
+        /* bootstrap-grid.css contains no reset, so the box model is set here */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        /* Only specific elements: * { margin: 0; } would also remove the auto margins of .container */
+        body, h1, p, ul {
+            margin: 0;
+        }
+
+        body {
+            font-family: system-ui, sans-serif;
+            color: rgb(236 233 230);
+            line-height: 1.5;
+        }
+
+        header {
+            background-color: rgb(250 94 94);
+        }
+
+        nav {
+            background-color: rgb(255 132 0);
+        }
+
+        main {
+            color: rgb(67 67 67);
+            background-color: rgb(255 182 0);
+        }
+
+        aside {
+            background-color: rgb(228 42 135);
+        }
+
+        footer {
+            background-color: rgb(67 67 67);
+        }
+
+        header, nav, main, aside, footer {
+            padding: 0.5em;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="row">
+        <header class="col-12">
+            <h1>Heading</h1>
+        </header>
+        <nav class="md:col-3">
+            <ul>
+                <li>Navigation 1</li>
+                <li>Navigation 2</li>
+            </ul>
+        </nav>
+        <main class="md:col-6">
+            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
+                Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec quam felis,
+                ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim. Donec pede justo,
+                fringilla vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut, imperdiet a, venenatis
+                vitae, justo.</p>
+        </main>
+        <aside class="md:col-3">
+            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+        </aside>
+        <footer class="col-12">
+            <p>&copy; 2026 The Author</p>
+        </footer>
+    </div>
+</div>
+</body>
+</html>
