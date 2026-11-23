@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WAI-ARIA: Menu Button</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            padding: 1rem;
+            background-color: rgb(51 51 51);
+            color: white;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav button {
+            margin-block-start: 0.5rem;
+            padding: 0.5rem 1rem;
+            border: 1px solid white;
+            border-radius: 4px;
+            font: inherit;
+            background-color: transparent;
+            color: white;
+            cursor: pointer;
+        }
+
+        nav button[aria-expanded="true"] {
+            background-color: white;
+            color: rgb(51 51 51);
+        }
+
+        #menu {
+            gap: 1.5rem;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        #menu li {
+            margin-block-start: 0.5rem;
+        }
+
+        #menu a {
+            color: white;
+        }
+
+        [aria-current="page"] {
+            font-weight: bold;
+        }
+
+        :focus-visible {
+            outline: 3px solid rgb(77 166 255);
+            outline-offset: 2px;
+        }
+
+        main {
+            padding: 1rem;
+        }
+
+        @media (width >= 48rem) {
+            nav button {
+                display: none;
+            }
+
+            #menu {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <p>John Doe</p>
+    <nav aria-label="Main">
+        <button type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+        <ul id="menu" hidden>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Home</h1>
+    <p>Make the browser window narrower than 48rem to see the menu button. A screen reader announces whether the menu is expanded or collapsed.</p>
+</main>
+
+<script>
+    const button = document.querySelector("nav button");
+    const menu = document.getElementById(button.getAttribute("aria-controls"));
+
+    // Opens or closes the menu and updates the ARIA state of the button.
+    button.addEventListener("click", function () {
+        const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+        button.setAttribute("aria-expanded", String(!isExpanded));
+        menu.hidden = isExpanded;
+    });
+</script>
+</body>
+</html>

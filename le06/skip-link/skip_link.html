@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skip Link</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            margin: 0;
+        }
+
+        .skip-link {
+            position: absolute;
+            top: 0;
+            left: 0;
+            padding: 0.5rem 1rem;
+            background-color: white;
+            color: black;
+            translate: 0 -100%;
+        }
+
+        .skip-link:focus-visible {
+            translate: 0;
+        }
+
+        header, nav, main {
+            padding: 1rem;
+        }
+
+        header {
+            background-color: rgb(51 51 51);
+            color: white;
+        }
+
+        nav ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+    </style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header>
+    <p>John Doe</p>
+</header>
+
+<nav aria-label="Main">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="talks.html">Talks</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<main id="main">
+    <h1>Welcome</h1>
+    <p>Reload the page and press the Tab key. The skip link appears in the top left corner. Press Enter to jump directly to the main content.</p>
+    <p><a href="projects.html">See my projects</a></p>
+</main>
+</body>
+</html>
