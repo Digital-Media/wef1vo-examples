@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://www.hochleitner.cc/schemas/recipe.schema.json",
+  "title": "Recipe",
+  "description": "A cooking recipe with ingredients and preparation steps.",
+  "type": "object",
+  "properties": {
+    "title": {
+      "description": "The title of the recipe.",
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "description": "The URL of the source of the recipe.",
+      "type": "string",
+      "format": "uri"
+    },
+    "ingredients": {
+      "description": "The list of ingredients of the recipe.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "description": "The name of the ingredient.",
+            "type": "string",
+            "minLength": 1
+          },
+          "amount": {
+            "description": "The amount of the ingredient.",
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "unit": {
+            "description": "The unit of the amount.",
+            "type": "string",
+            "enum": [
+              "g",
+              "ml",
+              "piece",
+              "pinch"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "amount",
+          "unit"
+        ]
+      }
+    },
+    "preparation": {
+      "description": "The preparation steps of the recipe.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "source",
+    "ingredients",
+    "preparation"
+  ]
+}

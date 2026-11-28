@@ -1,0 +1,11 @@
+%YAML 1.2
+---
+recipe: Tyrolean dumplings
+difficulty: easy
+vegetarian: false
+...
+---
+recipe: Cheese spaetzle
+difficulty: easy
+vegetarian: true
+...

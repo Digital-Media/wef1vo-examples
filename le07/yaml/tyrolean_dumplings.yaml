@@ -1,0 +1,61 @@
+# Tyrolean dumpling recipe
+%YAML 1.2
+---
+title: The Classic Tyrolean Dumpling
+source: https://www.ichkoche.at/der-klassische-tiroler-knoedel-rezept-4386
+ingredients:
+  - name: Bread cubes
+    amount: 350
+    unit: g
+  - name: Milk
+    amount: 200
+    unit: ml
+  - name: Eggs
+    amount: 4
+    unit: piece
+  - name: Bacon
+    amount: 100
+    unit: g
+  - name: Smoked sausage
+    amount: 100
+    unit: g
+  - name: Butter
+    amount: 20
+    unit: g
+  - name: Onion
+    amount: 1
+    unit: piece
+  - name: Parsley
+    amount: 10
+    unit: g
+  - name: Salt
+    amount: 1
+    unit: pinch
+  - name: Nutmeg
+    amount: 1
+    unit: pinch
+  - name: Flour
+    amount: 80
+    unit: g
+  - name: Chives
+    amount: 10
+    unit: g
+preparation:
+  - >
+    Mix the bread cubes with the milk and eggs and let them soak for 20 to 30
+    minutes.
+  - >
+    Fry the finely diced bacon and the finely chopped sausage in melted butter
+    together with the onion, parsley and chives, and season with salt and
+    nutmeg. Sprinkle the flour over it and knead all ingredients into a firm but
+    not too moist dough.
+  - >
+    Shape dumplings with moistened hands.
+  - >
+    Cook one of them as a test dumpling in salted water for just under 15
+    minutes. If the test dumpling is too soft, knead some more flour into the
+    dough.
+  - >
+    Only cook the remaining dumplings once the dough is firm enough.
+  - >
+    Serve the Tyrolean dumplings sprinkled with chives.
